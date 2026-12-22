@@ -1,0 +1,22 @@
+=== Open #9 null [east_west] ===
+  east_west fold 0: 15 mirrors, 8 draws
+  east_west fold 1: 15 mirrors, 8 draws
+  east_west fold 2: 15 mirrors, 8 draws
+  east_west fold 3: 15 mirrors, 8 draws
+  east_west fold 4: 16 mirrors, 8 draws
+wrote results/open9_null/null_deltas_east_west.json 282s
+=== Open #9 null [near_far] ===
+  near_far fold 0: 28 mirrors, 8 draws
+  near_far fold 1: 28 mirrors, 8 draws
+  near_far fold 2: 28 mirrors, 8 draws
+  near_far fold 3: 27 mirrors, 8 draws
+  near_far fold 4: 28 mirrors, 8 draws
+wrote results/open9_null/null_deltas_near_far.json 492s
+=== Open #9 null [id_random] ===
+  id_random fold 0: 30 mirrors, 8 draws
+  id_random fold 1: 29 mirrors, 8 draws
+  id_random fold 2: 30 mirrors, 8 draws
+  id_random fold 3: 30 mirrors, 8 draws
+  id_random fold 4: 29 mirrors, 8 draws
+wrote results/open9_null/null_deltas_id_random.json 798s
+=== SLURM OPEN #9 NULL COMPLETE ===

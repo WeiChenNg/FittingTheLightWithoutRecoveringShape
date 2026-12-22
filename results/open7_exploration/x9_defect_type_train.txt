@@ -1,0 +1,37 @@
+######## aperture x1.00
+== union_138 n=138 top20%=28
+   neg tilt/detilt losses: 3/0; additivity (tilt+detilt)/truth median=0.75 IQR=[0.42,0.97]
+   tilt share all: median=0.01  p90=0.54  max=1.00
+   tilt share top20%: median=0.01 max=0.50
+   share>0.5: all=11  top20%=1
+   share>0.4: all=17  top20%=3
+   share>0.3: all=20  top20%=3
+   share>0.2: all=23  top20%=6
+   field total loss share from tilt part (sum tilt+ / sum(tilt+ + detilt+)) = 0.131
+== east_west n=66 top20%=13
+   neg tilt/detilt losses: 3/0; additivity (tilt+detilt)/truth median=0.67 IQR=[0.39,0.93]
+   tilt share all: median=0.02  p90=0.58  max=1.00
+   tilt share top20%: median=0.00 max=0.18
+   share>0.5: all=7  top20%=0
+   share>0.4: all=10  top20%=0
+   share>0.3: all=13  top20%=0
+   share>0.2: all=13  top20%=0
+   field total loss share from tilt part (sum tilt+ / sum(tilt+ + detilt+)) = 0.019
+== id_random n=126 top20%=25
+   neg tilt/detilt losses: 3/0; additivity (tilt+detilt)/truth median=0.76 IQR=[0.42,0.97]
+   tilt share all: median=0.02  p90=0.56  max=1.00
+   tilt share top20%: median=0.02 max=0.50
+   share>0.5: all=11  top20%=1
+   share>0.4: all=17  top20%=3
+   share>0.3: all=20  top20%=3
+   share>0.2: all=23  top20%=6
+   field total loss share from tilt part (sum tilt+ / sum(tilt+ + detilt+)) = 0.138
+== near_far n=115 top20%=23
+   neg tilt/detilt losses: 3/0; additivity (tilt+detilt)/truth median=0.63 IQR=[0.33,0.90]
+   tilt share all: median=0.01  p90=0.61  max=1.00
+   tilt share top20%: median=0.01 max=0.32
+   share>0.5: all=10  top20%=0
+   share>0.4: all=14  top20%=0
+   share>0.3: all=16  top20%=1
+   share>0.2: all=16  top20%=1
+   field total loss share from tilt part (sum tilt+ / sum(tilt+ + detilt+)) = 0.030

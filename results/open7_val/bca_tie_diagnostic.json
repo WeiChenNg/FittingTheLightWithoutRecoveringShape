@@ -1,0 +1,114 @@
+{
+  "note": "Read-only diagnostic of discrete D==0 tie mass in 10000 bootstrap replicates (seed=42) for BCa transparency.",
+  "splits": {
+    "id_random": {
+      "d_obs": 0.0,
+      "boot_frac_lt_0": 0.0218,
+      "boot_frac_eq_0": 0.9181,
+      "boot_frac_gt_0": 0.0601,
+      "percentile_95_ci": [
+        0.0,
+        0.06142
+      ],
+      "percentile_verdict_at_010": "B",
+      "picked_S_only": [],
+      "picked_G_only": [],
+      "swapped_mirror_details": {}
+    },
+    "near_far": {
+      "d_obs": 0.0,
+      "boot_frac_lt_0": 0.2466,
+      "boot_frac_eq_0": 0.7517,
+      "boot_frac_gt_0": 0.0017,
+      "percentile_95_ci": [
+        -0.13889,
+        0.0
+      ],
+      "percentile_verdict_at_010": "B",
+      "picked_S_only": [],
+      "picked_G_only": [],
+      "swapped_mirror_details": {}
+    },
+    "east_west": {
+      "d_obs": -0.15379,
+      "boot_frac_lt_0": 0.6431,
+      "boot_frac_eq_0": 0.1446,
+      "boot_frac_gt_0": 0.2123,
+      "percentile_95_ci": [
+        -0.39153,
+        0.07223
+      ],
+      "percentile_verdict_at_010": "B",
+      "picked_S_only": [
+        "AB27",
+        "AD29"
+      ],
+      "picked_G_only": [
+        "AZ26",
+        "AZ27"
+      ],
+      "swapped_mirror_details": {
+        "AB27": {
+          "r_m": 49.59,
+          "east_m": -39.43,
+          "dl_truth_w": 0.009359,
+          "G_one_minus_eta_pm_w": 0.000793,
+          "F1_excess_pm_m": 0.158642,
+          "z_G": -0.176844,
+          "z_F1_excess_pm": 1.638121,
+          "S_primary": 0.232687,
+          "rank_S": 4.0,
+          "rank_G": 9.0,
+          "rank_truth": 5.0,
+          "picked_top20_S": true,
+          "picked_top20_G": false
+        },
+        "AD29": {
+          "r_m": 49.73,
+          "east_m": -30.58,
+          "dl_truth_w": 0.000625,
+          "G_one_minus_eta_pm_w": 0.0,
+          "F1_excess_pm_m": 0.122335,
+          "z_G": -0.32802,
+          "z_F1_excess_pm": 1.213748,
+          "S_primary": -0.024583,
+          "rank_S": 5.0,
+          "rank_G": 18.0,
+          "rank_truth": 12.0,
+          "picked_top20_S": true,
+          "picked_top20_G": false
+        },
+        "AZ26": {
+          "r_m": 168.96,
+          "east_m": -43.07,
+          "dl_truth_w": 0.021669,
+          "G_one_minus_eta_pm_w": 0.002547,
+          "F1_excess_pm_m": -0.050571,
+          "z_G": 0.157536,
+          "z_F1_excess_pm": -0.807258,
+          "S_primary": -0.044279,
+          "rank_S": 6.0,
+          "rank_G": 4.0,
+          "rank_truth": 3.0,
+          "picked_top20_S": false,
+          "picked_top20_G": true
+        },
+        "AZ27": {
+          "r_m": 167.88,
+          "east_m": -38.76,
+          "dl_truth_w": 0.009356,
+          "G_one_minus_eta_pm_w": 0.002143,
+          "F1_excess_pm_m": -0.16109,
+          "z_G": 0.080518,
+          "z_F1_excess_pm": -2.099055,
+          "S_primary": -0.444246,
+          "rank_S": 19.0,
+          "rank_G": 5.0,
+          "rank_truth": 6.0,
+          "picked_top20_S": false,
+          "picked_top20_G": true
+        }
+      }
+    }
+  }
+}

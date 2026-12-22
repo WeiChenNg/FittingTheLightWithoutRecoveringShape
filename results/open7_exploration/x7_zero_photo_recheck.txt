@@ -1,0 +1,36 @@
+== id_random n=126  loss share top20%=0.95
+  oracle               CLR@10=1.000 CLR@20=1.000 CLR@30=1.000  rho=+1.00
+  r_m                  CLR@10=0.888 CLR@20=0.894 CLR@30=0.852  rho=+0.53
+  geo_1-eta_ideal      CLR@10=0.822 CLR@20=0.911 CLR@30=0.976  rho=+0.84
+  geo_F1_pm            CLR@10=0.822 CLR@20=0.951 CLR@30=0.946  rho=+0.78
+  photo_F1_raw         CLR@10=0.811 CLR@20=0.947 CLR@30=0.971  rho=+0.75
+  photo_F1_excess_pm   CLR@10=0.566 CLR@20=0.586 CLR@30=0.815  rho=+0.40
+  within geo top30% (n=38): rho(F1_excess_pm, loss)=+0.42
+  F1_raw-r_m=+0.054; geo-r_m=+0.017; F1_raw-geo=+0.036
+  power keys: ['n_val_sim', 'n_sim_valid', 'mean_d', 'sd_d', 'median_ci_width', 'mean_ci_width', 'p_verdict_A', 'p_verdict_B', 'p_verdict_C']
+  power F1_raw_m: {'n_val_sim': 32, 'n_sim_valid': 400, 'mean_d': 0.06798, 'sd_d': 0.12046, 'median_ci_width': 0.60315, 'mean_ci_width': 0.6228, 'p_verdict_A': 0.0025, 'p_verdict_B': 0.2125, 'p_verdict_C': 0.785}
+  top20 defect counts: {'tilt_dom': 1, 'detilt_dom': 24}
+== near_far n=115  loss share top20%=0.98
+  oracle               CLR@10=1.000 CLR@20=1.000 CLR@30=1.000  rho=+1.00
+  r_m                  CLR@10=0.076 CLR@20=0.072 CLR@30=0.274  rho=+0.26
+  geo_1-eta_ideal      CLR@10=0.729 CLR@20=0.889 CLR@30=0.910  rho=+0.74
+  geo_F1_pm            CLR@10=0.605 CLR@20=0.768 CLR@30=0.916  rho=+0.66
+  photo_F1_raw         CLR@10=0.601 CLR@20=0.842 CLR@30=0.974  rho=+0.61
+  photo_F1_excess_pm   CLR@10=0.536 CLR@20=0.783 CLR@30=0.777  rho=+0.33
+  within geo top30% (n=34): rho(F1_excess_pm, loss)=+0.75
+  F1_raw-r_m=+0.771; geo-r_m=+0.818; F1_raw-geo=-0.047
+  power keys: ['n_val_sim', 'n_sim_valid', 'mean_d', 'sd_d', 'median_ci_width', 'mean_ci_width', 'p_verdict_A', 'p_verdict_B', 'p_verdict_C']
+  power F1_raw_m: {'n_val_sim': 30, 'n_sim_valid': 400, 'mean_d': 0.68959, 'sd_d': 0.26105, 'median_ci_width': 0.981, 'mean_ci_width': 0.97485, 'p_verdict_A': 0.4175, 'p_verdict_B': 0.0025, 'p_verdict_C': 0.58}
+  top20 defect counts: {'tilt_dom': 0, 'detilt_dom': 23}
+== east_west n=66  loss share top20%=0.91
+  oracle               CLR@10=1.000 CLR@20=1.000 CLR@30=1.000  rho=+1.00
+  r_m                  CLR@10=0.531 CLR@20=0.417 CLR@30=0.403  rho=+0.21
+  geo_1-eta_ideal      CLR@10=0.434 CLR@20=0.631 CLR@30=0.902  rho=+0.75
+  geo_F1_pm            CLR@10=0.654 CLR@20=0.777 CLR@30=0.840  rho=+0.70
+  photo_F1_raw         CLR@10=0.662 CLR@20=0.776 CLR@30=0.949  rho=+0.73
+  photo_F1_excess_pm   CLR@10=0.602 CLR@20=0.535 CLR@30=0.890  rho=+0.47
+  within geo top30% (n=20): rho(F1_excess_pm, loss)=+0.64
+  F1_raw-r_m=+0.359; geo-r_m=+0.214; F1_raw-geo=+0.145
+  power keys: ['n_val_sim', 'n_sim_valid', 'mean_d', 'sd_d', 'median_ci_width', 'mean_ci_width', 'p_verdict_A', 'p_verdict_B', 'p_verdict_C']
+  power F1_raw_m: {'n_val_sim': 23, 'n_sim_valid': 400, 'mean_d': 0.44905, 'sd_d': 0.24925, 'median_ci_width': 1.05323, 'mean_ci_width': 1.05189, 'p_verdict_A': 0.1775, 'p_verdict_B': 0.0, 'p_verdict_C': 0.8225}
+  top20 defect counts: {'tilt_dom': 0, 'detilt_dom': 13}

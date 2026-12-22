@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Heliostat inverse-rendering benchmark: code and archived outputs"
+authors:
+  - family-names: Ng
+    given-names: WeiChen
+version: 1.0.0
+license: MIT
+repository-code: "[repository URL]"
+keywords:
+  - concentrated solar power
+  - heliostat
+  - inverse rendering
+  - differentiable ray tracing
+  - pre-registration

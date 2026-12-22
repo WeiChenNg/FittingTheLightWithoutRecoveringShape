@@ -1,0 +1,725 @@
+{
+  "qc_rule": {
+    "condition": "FAIL if fit_normal_rmse_mrad > 1.0 AND fit_normal_rmse_mrad > 0.5 * warp_normal_rmse_mrad (float64 atan2)",
+    "abs_mrad_gt": 1.0,
+    "rel_ratio_gt": 0.5,
+    "val_test_gap_max_days": 30.0
+  },
+  "n_evaluated_mirrors": 221,
+  "n_excluded_all_roles": 13,
+  "n_excluded_val_test_only": 5,
+  "excluded_all_roles": [
+    "AB35",
+    "AB37",
+    "AB43",
+    "AB46",
+    "AC48",
+    "AD39",
+    "AD43",
+    "AE23",
+    "AF29",
+    "AF30",
+    "AF36",
+    "AP61",
+    "BB40"
+  ],
+  "excluded_val_test_only": [
+    "AA30",
+    "AC29",
+    "AC41",
+    "AE24",
+    "AO34"
+  ],
+  "recovered_by_alt_scan": [
+    {
+      "heliostat_id": "AA30",
+      "rejected_scan": {
+        "datetime": "2023-09-07T21:35:11Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 6.2439,
+        "fit_normal_median_mrad": 2.7345,
+        "warp_normal_rmse_mrad": 3.7759,
+        "fit_to_warp_ratio": 1.6536,
+        "min_cal_gap_days": 0.61,
+        "n_cal_within_30d": 3,
+        "qc_pass": false
+      },
+      "selected_clean_scan": {
+        "datetime": "2021-09-08T19:12:04Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.2287,
+        "fit_normal_median_mrad": 0.1666,
+        "warp_normal_rmse_mrad": 1.5546,
+        "fit_to_warp_ratio": 0.1471,
+        "min_cal_gap_days": 119.76,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      }
+    },
+    {
+      "heliostat_id": "AC29",
+      "rejected_scan": {
+        "datetime": "2023-09-07T20:41:44Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 2.6478,
+        "fit_normal_median_mrad": 1.499,
+        "warp_normal_rmse_mrad": 1.8491,
+        "fit_to_warp_ratio": 1.4319,
+        "min_cal_gap_days": 0.35,
+        "n_cal_within_30d": 3,
+        "qc_pass": false
+      },
+      "selected_clean_scan": {
+        "datetime": "2021-09-09T21:11:10Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.4098,
+        "fit_normal_median_mrad": 0.1667,
+        "warp_normal_rmse_mrad": 1.6133,
+        "fit_to_warp_ratio": 0.254,
+        "min_cal_gap_days": 118.71,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      }
+    },
+    {
+      "heliostat_id": "AC41",
+      "rejected_scan": {
+        "datetime": "2023-09-07T21:05:04Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.4022,
+        "fit_normal_median_mrad": 0.4113,
+        "warp_normal_rmse_mrad": 0.9213,
+        "fit_to_warp_ratio": 1.522,
+        "min_cal_gap_days": 0.72,
+        "n_cal_within_30d": 3,
+        "qc_pass": false
+      },
+      "selected_clean_scan": {
+        "datetime": "2021-09-08T21:20:40Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.2132,
+        "fit_normal_median_mrad": 0.1646,
+        "warp_normal_rmse_mrad": 1.0584,
+        "fit_to_warp_ratio": 0.2015,
+        "min_cal_gap_days": 148.55,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      }
+    },
+    {
+      "heliostat_id": "AE24",
+      "rejected_scan": {
+        "datetime": "2023-09-07T20:54:18Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 2.2526,
+        "fit_normal_median_mrad": 0.3704,
+        "warp_normal_rmse_mrad": 1.4326,
+        "fit_to_warp_ratio": 1.5724,
+        "min_cal_gap_days": 0.35,
+        "n_cal_within_30d": 16,
+        "qc_pass": false
+      },
+      "selected_clean_scan": {
+        "datetime": "2021-09-09T19:49:45Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.2929,
+        "fit_normal_median_mrad": 0.1522,
+        "warp_normal_rmse_mrad": 1.0777,
+        "fit_to_warp_ratio": 0.2718,
+        "min_cal_gap_days": 118.79,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      }
+    },
+    {
+      "heliostat_id": "AO34",
+      "rejected_scan": {
+        "datetime": "2022-03-03T18:55:32Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.0362,
+        "fit_normal_median_mrad": 0.4386,
+        "warp_normal_rmse_mrad": 1.6717,
+        "fit_to_warp_ratio": 0.6199,
+        "min_cal_gap_days": 0.39,
+        "n_cal_within_30d": 21,
+        "qc_pass": false
+      },
+      "selected_clean_scan": {
+        "datetime": "2021-09-09T20:20:16Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.4863,
+        "fit_normal_median_mrad": 0.2044,
+        "warp_normal_rmse_mrad": 1.4805,
+        "fit_to_warp_ratio": 0.3285,
+        "min_cal_gap_days": 126.57,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      }
+    }
+  ],
+  "excluded_details": {
+    "AA30": {
+      "status": "pass_train_only_gap_gt30d",
+      "selected": {
+        "datetime": "2021-09-08T19:12:04Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.2287,
+        "fit_normal_median_mrad": 0.1666,
+        "warp_normal_rmse_mrad": 1.5546,
+        "fit_to_warp_ratio": 0.1471,
+        "min_cal_gap_days": 119.76,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      },
+      "all_scans": [
+        {
+          "datetime": "2021-09-08T19:12:04Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 0.2287,
+          "fit_normal_median_mrad": 0.1666,
+          "warp_normal_rmse_mrad": 1.5546,
+          "fit_to_warp_ratio": 0.1471,
+          "min_cal_gap_days": 119.76,
+          "n_cal_within_30d": 0,
+          "qc_pass": true
+        },
+        {
+          "datetime": "2023-09-07T21:35:11Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 6.2439,
+          "fit_normal_median_mrad": 2.7345,
+          "warp_normal_rmse_mrad": 3.7759,
+          "fit_to_warp_ratio": 1.6536,
+          "min_cal_gap_days": 0.61,
+          "n_cal_within_30d": 3,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AB35": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2021-08-19T21:10:20Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 15.8445,
+        "fit_normal_median_mrad": 11.6776,
+        "warp_normal_rmse_mrad": 6.4509,
+        "fit_to_warp_ratio": 2.4562,
+        "min_cal_gap_days": 175.7,
+        "n_cal_within_30d": 0,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2021-08-19T21:10:20Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 15.8445,
+          "fit_normal_median_mrad": 11.6776,
+          "warp_normal_rmse_mrad": 6.4509,
+          "fit_to_warp_ratio": 2.4562,
+          "min_cal_gap_days": 175.7,
+          "n_cal_within_30d": 0,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AB37": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2021-08-19T21:10:20Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.7562,
+        "fit_normal_median_mrad": 1.2998,
+        "warp_normal_rmse_mrad": 0.6336,
+        "fit_to_warp_ratio": 2.7716,
+        "min_cal_gap_days": 144.57,
+        "n_cal_within_30d": 0,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2021-08-19T21:10:20Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.7562,
+          "fit_normal_median_mrad": 1.2998,
+          "warp_normal_rmse_mrad": 0.6336,
+          "fit_to_warp_ratio": 2.7716,
+          "min_cal_gap_days": 144.57,
+          "n_cal_within_30d": 0,
+          "qc_pass": false
+        },
+        {
+          "datetime": "2021-08-19T21:10:20Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.7562,
+          "fit_normal_median_mrad": 1.2998,
+          "warp_normal_rmse_mrad": 0.6336,
+          "fit_to_warp_ratio": 2.7716,
+          "min_cal_gap_days": 144.57,
+          "n_cal_within_30d": 0,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AB43": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2022-03-03T18:39:40Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.9831,
+        "fit_normal_median_mrad": 0.2384,
+        "warp_normal_rmse_mrad": 3.4488,
+        "fit_to_warp_ratio": 0.575,
+        "min_cal_gap_days": 0.72,
+        "n_cal_within_30d": 35,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2022-03-03T18:39:40Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.9831,
+          "fit_normal_median_mrad": 0.2384,
+          "warp_normal_rmse_mrad": 3.4488,
+          "fit_to_warp_ratio": 0.575,
+          "min_cal_gap_days": 0.72,
+          "n_cal_within_30d": 35,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AB46": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T21:23:10Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.1057,
+        "fit_normal_median_mrad": 0.3403,
+        "warp_normal_rmse_mrad": 1.5651,
+        "fit_to_warp_ratio": 0.7065,
+        "min_cal_gap_days": 7.46,
+        "n_cal_within_30d": 11,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T21:23:10Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.1057,
+          "fit_normal_median_mrad": 0.3403,
+          "warp_normal_rmse_mrad": 1.5651,
+          "fit_to_warp_ratio": 0.7065,
+          "min_cal_gap_days": 7.46,
+          "n_cal_within_30d": 11,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AC29": {
+      "status": "pass_train_only_gap_gt30d",
+      "selected": {
+        "datetime": "2021-09-09T21:11:10Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.4098,
+        "fit_normal_median_mrad": 0.1667,
+        "warp_normal_rmse_mrad": 1.6133,
+        "fit_to_warp_ratio": 0.254,
+        "min_cal_gap_days": 118.71,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      },
+      "all_scans": [
+        {
+          "datetime": "2021-09-08T19:29:54Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 0.6081,
+          "fit_normal_median_mrad": 0.1814,
+          "warp_normal_rmse_mrad": 1.5336,
+          "fit_to_warp_ratio": 0.3965,
+          "min_cal_gap_days": 119.78,
+          "n_cal_within_30d": 0,
+          "qc_pass": true
+        },
+        {
+          "datetime": "2021-09-09T21:11:10Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 0.4098,
+          "fit_normal_median_mrad": 0.1667,
+          "warp_normal_rmse_mrad": 1.6133,
+          "fit_to_warp_ratio": 0.254,
+          "min_cal_gap_days": 118.71,
+          "n_cal_within_30d": 0,
+          "qc_pass": true
+        },
+        {
+          "datetime": "2023-09-07T20:41:44Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 2.6478,
+          "fit_normal_median_mrad": 1.499,
+          "warp_normal_rmse_mrad": 1.8491,
+          "fit_to_warp_ratio": 1.4319,
+          "min_cal_gap_days": 0.35,
+          "n_cal_within_30d": 3,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AC41": {
+      "status": "pass_train_only_gap_gt30d",
+      "selected": {
+        "datetime": "2021-09-08T21:20:40Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.2132,
+        "fit_normal_median_mrad": 0.1646,
+        "warp_normal_rmse_mrad": 1.0584,
+        "fit_to_warp_ratio": 0.2015,
+        "min_cal_gap_days": 148.55,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      },
+      "all_scans": [
+        {
+          "datetime": "2021-09-08T21:20:40Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 0.2132,
+          "fit_normal_median_mrad": 0.1646,
+          "warp_normal_rmse_mrad": 1.0584,
+          "fit_to_warp_ratio": 0.2015,
+          "min_cal_gap_days": 148.55,
+          "n_cal_within_30d": 0,
+          "qc_pass": true
+        },
+        {
+          "datetime": "2023-09-07T21:05:04Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.4022,
+          "fit_normal_median_mrad": 0.4113,
+          "warp_normal_rmse_mrad": 0.9213,
+          "fit_to_warp_ratio": 1.522,
+          "min_cal_gap_days": 0.72,
+          "n_cal_within_30d": 3,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AC48": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T21:08:45Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.2568,
+        "fit_normal_median_mrad": 0.5402,
+        "warp_normal_rmse_mrad": 1.4699,
+        "fit_to_warp_ratio": 0.855,
+        "min_cal_gap_days": 0.6,
+        "n_cal_within_30d": 9,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T21:08:45Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.2568,
+          "fit_normal_median_mrad": 0.5402,
+          "warp_normal_rmse_mrad": 1.4699,
+          "fit_to_warp_ratio": 0.855,
+          "min_cal_gap_days": 0.6,
+          "n_cal_within_30d": 9,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AD39": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T20:33:11Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.7828,
+        "fit_normal_median_mrad": 0.2468,
+        "warp_normal_rmse_mrad": 1.1287,
+        "fit_to_warp_ratio": 1.5795,
+        "min_cal_gap_days": 0.47,
+        "n_cal_within_30d": 6,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T20:33:11Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.7828,
+          "fit_normal_median_mrad": 0.2468,
+          "warp_normal_rmse_mrad": 1.1287,
+          "fit_to_warp_ratio": 1.5795,
+          "min_cal_gap_days": 0.47,
+          "n_cal_within_30d": 6,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AD43": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T20:35:58Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.3777,
+        "fit_normal_median_mrad": 0.204,
+        "warp_normal_rmse_mrad": 1.3612,
+        "fit_to_warp_ratio": 1.0121,
+        "min_cal_gap_days": 3.67,
+        "n_cal_within_30d": 2,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T20:35:58Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.3777,
+          "fit_normal_median_mrad": 0.204,
+          "warp_normal_rmse_mrad": 1.3612,
+          "fit_to_warp_ratio": 1.0121,
+          "min_cal_gap_days": 3.67,
+          "n_cal_within_30d": 2,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AE23": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T20:50:02Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.828,
+        "fit_normal_median_mrad": 0.3315,
+        "warp_normal_rmse_mrad": 1.1436,
+        "fit_to_warp_ratio": 1.5984,
+        "min_cal_gap_days": 0.39,
+        "n_cal_within_30d": 27,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T20:50:02Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.828,
+          "fit_normal_median_mrad": 0.3315,
+          "warp_normal_rmse_mrad": 1.1436,
+          "fit_to_warp_ratio": 1.5984,
+          "min_cal_gap_days": 0.39,
+          "n_cal_within_30d": 27,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AE24": {
+      "status": "pass_train_only_gap_gt30d",
+      "selected": {
+        "datetime": "2021-09-09T19:49:45Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.2929,
+        "fit_normal_median_mrad": 0.1522,
+        "warp_normal_rmse_mrad": 1.0777,
+        "fit_to_warp_ratio": 0.2718,
+        "min_cal_gap_days": 118.79,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      },
+      "all_scans": [
+        {
+          "datetime": "2021-09-09T19:49:45Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 0.2929,
+          "fit_normal_median_mrad": 0.1522,
+          "warp_normal_rmse_mrad": 1.0777,
+          "fit_to_warp_ratio": 0.2718,
+          "min_cal_gap_days": 118.79,
+          "n_cal_within_30d": 0,
+          "qc_pass": true
+        },
+        {
+          "datetime": "2023-09-07T20:54:18Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 2.2526,
+          "fit_normal_median_mrad": 0.3704,
+          "warp_normal_rmse_mrad": 1.4326,
+          "fit_to_warp_ratio": 1.5724,
+          "min_cal_gap_days": 0.35,
+          "n_cal_within_30d": 16,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AF29": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T19:58:46Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.0648,
+        "fit_normal_median_mrad": 0.2744,
+        "warp_normal_rmse_mrad": 0.8489,
+        "fit_to_warp_ratio": 1.2543,
+        "min_cal_gap_days": 0.28,
+        "n_cal_within_30d": 3,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T19:58:46Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.0648,
+          "fit_normal_median_mrad": 0.2744,
+          "warp_normal_rmse_mrad": 0.8489,
+          "fit_to_warp_ratio": 1.2543,
+          "min_cal_gap_days": 0.28,
+          "n_cal_within_30d": 3,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AF30": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T19:59:26Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 3.2666,
+        "fit_normal_median_mrad": 0.8079,
+        "warp_normal_rmse_mrad": 1.5725,
+        "fit_to_warp_ratio": 2.0773,
+        "min_cal_gap_days": 0.69,
+        "n_cal_within_30d": 2,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T19:59:26Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 3.2666,
+          "fit_normal_median_mrad": 0.8079,
+          "warp_normal_rmse_mrad": 1.5725,
+          "fit_to_warp_ratio": 2.0773,
+          "min_cal_gap_days": 0.69,
+          "n_cal_within_30d": 2,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AF36": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2023-09-07T20:10:57Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.4763,
+        "fit_normal_median_mrad": 0.191,
+        "warp_normal_rmse_mrad": 1.3174,
+        "fit_to_warp_ratio": 1.1206,
+        "min_cal_gap_days": 0.26,
+        "n_cal_within_30d": 6,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2023-09-07T20:10:57Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.4763,
+          "fit_normal_median_mrad": 0.191,
+          "warp_normal_rmse_mrad": 1.3174,
+          "fit_to_warp_ratio": 1.1206,
+          "min_cal_gap_days": 0.26,
+          "n_cal_within_30d": 6,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AO34": {
+      "status": "pass_train_only_gap_gt30d",
+      "selected": {
+        "datetime": "2021-09-09T20:20:16Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 0.4863,
+        "fit_normal_median_mrad": 0.2044,
+        "warp_normal_rmse_mrad": 1.4805,
+        "fit_to_warp_ratio": 0.3285,
+        "min_cal_gap_days": 126.57,
+        "n_cal_within_30d": 0,
+        "qc_pass": true
+      },
+      "all_scans": [
+        {
+          "datetime": "2021-09-09T20:20:16Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 0.4863,
+          "fit_normal_median_mrad": 0.2044,
+          "warp_normal_rmse_mrad": 1.4805,
+          "fit_to_warp_ratio": 0.3285,
+          "min_cal_gap_days": 126.57,
+          "n_cal_within_30d": 0,
+          "qc_pass": true
+        },
+        {
+          "datetime": "2022-03-03T18:55:32Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.0362,
+          "fit_normal_median_mrad": 0.4386,
+          "warp_normal_rmse_mrad": 1.6717,
+          "fit_to_warp_ratio": 0.6199,
+          "min_cal_gap_days": 0.39,
+          "n_cal_within_30d": 21,
+          "qc_pass": false
+        }
+      ]
+    },
+    "AP61": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2022-03-03T18:20:14Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.1963,
+        "fit_normal_median_mrad": 0.2481,
+        "warp_normal_rmse_mrad": 1.661,
+        "fit_to_warp_ratio": 0.7202,
+        "min_cal_gap_days": 0.35,
+        "n_cal_within_30d": 20,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2022-03-03T18:20:14Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.1963,
+          "fit_normal_median_mrad": 0.2481,
+          "warp_normal_rmse_mrad": 1.661,
+          "fit_to_warp_ratio": 0.7202,
+          "min_cal_gap_days": 0.35,
+          "n_cal_within_30d": 20,
+          "qc_pass": false
+        }
+      ]
+    },
+    "BB40": {
+      "status": "excluded_all_roles",
+      "selected": {
+        "datetime": "2022-03-03T18:22:03Z",
+        "asset_key": "filled_measurement",
+        "fit_normal_rmse_mrad": 1.5312,
+        "fit_normal_median_mrad": 0.53,
+        "warp_normal_rmse_mrad": 1.7132,
+        "fit_to_warp_ratio": 0.8938,
+        "min_cal_gap_days": 1.15,
+        "n_cal_within_30d": 20,
+        "qc_pass": false
+      },
+      "all_scans": [
+        {
+          "datetime": "2022-03-03T18:22:03Z",
+          "asset_key": "filled_measurement",
+          "fit_normal_rmse_mrad": 1.5312,
+          "fit_normal_median_mrad": 0.53,
+          "warp_normal_rmse_mrad": 1.7132,
+          "fit_to_warp_ratio": 0.8938,
+          "min_cal_gap_days": 1.15,
+          "n_cal_within_30d": 20,
+          "qc_pass": false
+        }
+      ]
+    }
+  }
+}

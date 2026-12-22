@@ -1,0 +1,121 @@
+{
+  "seed": 42,
+  "total_clean_post_renovation": 235,
+  "pilot_mirrors_barred_from_test": [
+    "AA28",
+    "AP35",
+    "BA72"
+  ],
+  "id_random": {
+    "counts": {
+      "train": 157,
+      "excluded_pilot": 3,
+      "test": 40,
+      "val": 35
+    },
+    "gap_le_30d_counts": {
+      "excluded_pilot": 3,
+      "train": 61,
+      "test": 40,
+      "val": 35
+    },
+    "r_m_min_max": {
+      "train": [
+        25.29,
+        257.26
+      ],
+      "excluded_pilot": [
+        43.32,
+        233.06
+      ],
+      "test": [
+        31.11,
+        236.11
+      ],
+      "val": [
+        34.74,
+        231.01
+      ]
+    }
+  },
+  "near_far": {
+    "counts": {
+      "train": 146,
+      "excluded_pilot": 3,
+      "val": 35,
+      "test": 47,
+      "excluded_gap_gt30d": 4
+    },
+    "gap_le_30d_counts": {
+      "excluded_pilot": 3,
+      "train": 54,
+      "val": 35,
+      "test": 47
+    },
+    "r_m_min_max": {
+      "train": [
+        25.29,
+        116.15
+      ],
+      "excluded_pilot": [
+        43.32,
+        233.06
+      ],
+      "val": [
+        25.67,
+        116.08
+      ],
+      "test": [
+        142.19,
+        244.14
+      ],
+      "excluded_gap_gt30d": [
+        237.04,
+        257.26
+      ]
+    }
+  },
+  "east_west": {
+    "counts": {
+      "train": 76,
+      "excluded_pilot": 3,
+      "val": 30,
+      "excluded_buffer": 35,
+      "test": 75,
+      "excluded_gap_gt30d": 16
+    },
+    "gap_le_30d_counts": {
+      "excluded_pilot": 3,
+      "val": 30,
+      "excluded_buffer": 15,
+      "test": 75,
+      "train": 16
+    },
+    "r_m_min_max": {
+      "train": [
+        26.8,
+        184.01
+      ],
+      "excluded_pilot": [
+        43.32,
+        233.06
+      ],
+      "val": [
+        33.51,
+        183.23
+      ],
+      "excluded_buffer": [
+        25.29,
+        154.97
+      ],
+      "test": [
+        28.45,
+        244.14
+      ],
+      "excluded_gap_gt30d": [
+        52.34,
+        257.26
+      ]
+    }
+  }
+}

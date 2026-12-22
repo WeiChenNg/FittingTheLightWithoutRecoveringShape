@@ -1,0 +1,27 @@
+{
+ "id_random": {
+  "n_gap_le_30": 54,
+  "partial_r_gap_le_30": 0.4009529254812273,
+  "n_test": 37,
+  "power": 0.74,
+  "boot_r_median": 0.3808973923304584
+ },
+ "near_far": {
+  "n_gap_le_30": 49,
+  "partial_r_gap_le_30": 0.28377551020408165,
+  "n_test": 45,
+  "power": 0.5166666666666667,
+  "boot_r_median": 0.2604778246799147
+ },
+ "east_west": {
+  "n_gap_le_30": 16,
+  "partial_r_gap_le_30": 0.2529411764705882,
+  "n_test": 67,
+  "power": 0.5866666666666667,
+  "boot_r_median": 0.2375421358670728
+ },
+ "overall_power_bounds": [
+  0.22430222222222224,
+  0.5166666666666667
+ ]
+}

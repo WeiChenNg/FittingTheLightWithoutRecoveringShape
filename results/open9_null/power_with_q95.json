@@ -1,0 +1,23 @@
+{
+ "per_split": {
+  "id_random": {
+   "n_test": 37,
+   "power_perm_only": 0.74,
+   "power_with_q95": 0.6666666666666666
+  },
+  "near_far": {
+   "n_test": 45,
+   "power_perm_only": 0.5166666666666667,
+   "power_with_q95": 0.42
+  },
+  "east_west": {
+   "n_test": 67,
+   "power_perm_only": 0.5866666666666667,
+   "power_with_q95": 0.46
+  }
+ },
+ "overall_bounds_with_q95": [
+  0.1288,
+  0.42
+ ]
+}

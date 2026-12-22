@@ -1,0 +1,34 @@
+{
+ "id_random": {
+  "n_listed": 40,
+  "n_qc_excluded_known": 3,
+  "n_not_downloaded": 11,
+  "by_campaign": {
+   "2022-03-03": 8,
+   "2023-09-07": 18
+  },
+  "n_offset_campaign": 8
+ },
+ "near_far": {
+  "n_listed": 47,
+  "n_qc_excluded_known": 2,
+  "n_not_downloaded": 11,
+  "by_campaign": {
+   "2022-03-03": 12,
+   "2023-02-06": 16,
+   "2023-09-07": 6
+  },
+  "n_offset_campaign": 12
+ },
+ "east_west": {
+  "n_listed": 75,
+  "n_qc_excluded_known": 8,
+  "n_not_downloaded": 11,
+  "by_campaign": {
+   "2022-03-03": 17,
+   "2023-02-06": 13,
+   "2023-09-07": 26
+  },
+  "n_offset_campaign": 17
+ }
+}

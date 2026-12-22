@@ -1,0 +1,10 @@
+A keys split: ['split', 'n_mirrors', 'elapsed_s', 'by_scale']
+id_random dl_pm_w            fullG=0.9160 foldG_mean=0.92679 w=0.15 (X8 0.15) Gmu=0.00426595/0.00426595 Gsd=0.0113028/0.01130285 S_full=0.9776 nestedS_mean=0.9598
+id_random one_minus_eta_pm_w fullG=0.9160 foldG_mean=0.92679 w=0.1 (X8 0.1) Gmu=0.00603185/0.00603185 Gsd=0.0170922/0.01709224 S_full=0.9776 nestedS_mean=0.9598
+   indep power (100x1000) S vs G: {'A': 0.0, 'B': 0.44, 'C': 0.56} keys: ['clr_score', 'clr_baseline', 'd_obs', 'ci_low', 'ci_high', 'ci_width', 'verdict']
+near_far  dl_pm_w            fullG=0.8439 foldG_mean=0.82028 w=0.1 (X8 0.1) Gmu=0.000786191/0.00078619 Gsd=0.00278918/0.00278918 S_full=0.9227 nestedS_mean=0.8958
+near_far  one_minus_eta_pm_w fullG=0.8439 foldG_mean=0.82028 w=0.05 (X8 0.05) Gmu=0.0009848/0.0009848 Gsd=0.00397946/0.00397946 S_full=0.9227 nestedS_mean=0.9018
+   indep power (100x1000) S vs G: {'A': 0.0, 'B': 0.5, 'C': 0.5} keys: ['clr_score', 'clr_baseline', 'd_obs', 'ci_low', 'ci_high', 'ci_width', 'verdict']
+east_west dl_pm_w            fullG=0.4932 foldG_mean=0.68024 w=0.35 (X8 0.35) Gmu=0.00138711/0.00138711 Gsd=0.00368279/0.00368279 S_full=0.7784 nestedS_mean=0.8999
+east_west one_minus_eta_pm_w fullG=0.6980 foldG_mean=0.68024 w=0.25 (X8 0.25) Gmu=0.00172064/0.00172064 Gsd=0.00524554/0.00524554 S_full=0.7784 nestedS_mean=0.8999
+   indep power (100x1000) S vs G: {'A': 0.1, 'B': 0.24, 'C': 0.66} keys: ['clr_score', 'clr_baseline', 'd_obs', 'ci_low', 'ci_high', 'ci_width', 'verdict']

@@ -1,0 +1,137 @@
+{
+  "description": "Rebuilt deg-[3,3] 40-seed MC spread for K=0 PCA prior sampling (Audit Step 3)",
+  "cache_path": "data/clean_pool/nurbs_8x8_deg3_cache.pt",
+  "nurbs_degrees": [
+    3,
+    3
+  ],
+  "pythonhashseed": "0",
+  "base_seed": 42,
+  "n_seeds": 40,
+  "n_draws": 5,
+  "n_particles": 12,
+  "torch_version": "2.15.0+cu132",
+  "elapsed_s": 9.69,
+  "by_split_dim": {
+    "id_random_d8": {
+      "split": "id_random",
+      "latent_dim": 8,
+      "n_val_mirrors": 32,
+      "prior_mean_ctrl_z_mae_mm": 0.226714,
+      "cov90_z_t_pct": {
+        "mean": 89.7012,
+        "sd": 0.4993,
+        "min": 88.6328,
+        "max": 90.7202
+      },
+      "cov90_z_emp_pct": {
+        "mean": 85.1973,
+        "sd": 0.5741,
+        "min": 84.0649,
+        "max": 86.2646
+      },
+      "crps_z_mm": {
+        "mean": 0.1796,
+        "sd": 0.0022,
+        "min": 0.1739,
+        "max": 0.1837
+      },
+      "crps_z_rel_reduction_vs_prior_mean_pct": {
+        "mean": 20.7919,
+        "sd": 0.9918,
+        "min": 18.9845,
+        "max": 23.2995
+      }
+    },
+    "near_far_d8": {
+      "split": "near_far",
+      "latent_dim": 8,
+      "n_val_mirrors": 30,
+      "prior_mean_ctrl_z_mae_mm": 0.255252,
+      "cov90_z_t_pct": {
+        "mean": 86.6086,
+        "sd": 0.4871,
+        "min": 85.224,
+        "max": 87.9245
+      },
+      "cov90_z_emp_pct": {
+        "mean": 81.7895,
+        "sd": 0.5942,
+        "min": 80.2578,
+        "max": 83.3151
+      },
+      "crps_z_mm": {
+        "mean": 0.2033,
+        "sd": 0.0024,
+        "min": 0.1976,
+        "max": 0.211
+      },
+      "crps_z_rel_reduction_vs_prior_mean_pct": {
+        "mean": 20.3571,
+        "sd": 0.9496,
+        "min": 17.3555,
+        "max": 22.5745
+      }
+    },
+    "near_far_d32": {
+      "split": "near_far",
+      "latent_dim": 32,
+      "n_val_mirrors": 30,
+      "prior_mean_ctrl_z_mae_mm": 0.255252,
+      "cov90_z_t_pct": {
+        "mean": 88.5433,
+        "sd": 0.527,
+        "min": 87.4271,
+        "max": 89.4948
+      },
+      "cov90_z_emp_pct": {
+        "mean": 83.9314,
+        "sd": 0.5586,
+        "min": 82.6016,
+        "max": 84.7943
+      },
+      "crps_z_mm": {
+        "mean": 0.2038,
+        "sd": 0.0027,
+        "min": 0.1993,
+        "max": 0.2109
+      },
+      "crps_z_rel_reduction_vs_prior_mean_pct": {
+        "mean": 20.1526,
+        "sd": 1.0642,
+        "min": 17.3852,
+        "max": 21.9094
+      }
+    },
+    "east_west_d8": {
+      "split": "east_west",
+      "latent_dim": 8,
+      "n_val_mirrors": 23,
+      "prior_mean_ctrl_z_mae_mm": 0.246316,
+      "cov90_z_t_pct": {
+        "mean": 87.0924,
+        "sd": 0.5435,
+        "min": 85.5299,
+        "max": 88.159
+      },
+      "cov90_z_emp_pct": {
+        "mean": 82.0372,
+        "sd": 0.6757,
+        "min": 80.5367,
+        "max": 83.5666
+      },
+      "crps_z_mm": {
+        "mean": 0.1921,
+        "sd": 0.0023,
+        "min": 0.1878,
+        "max": 0.1968
+      },
+      "crps_z_rel_reduction_vs_prior_mean_pct": {
+        "mean": 21.997,
+        "sd": 0.9207,
+        "min": 20.0826,
+        "max": 23.7416
+      }
+    }
+  }
+}
