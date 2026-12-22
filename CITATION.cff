@@ -6,7 +6,7 @@ authors:
     given-names: WeiChen
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/WeiChenNg/fitting-the-light-without-recovering-the-shape"
+repository-code: "https://github.com/WeiChenNg/FittingTheLightWithoutRecoveringShape"
 keywords:
   - concentrated solar power
   - heliostat
