@@ -5,5 +5,6 @@ __pycache__/
 runtime_log.txt
 slurm_logs/
 docs/figures_paper/
+docs/figures_main/
 # raw PAINT downloads (not redistributed)
 data/clean_pool/*/

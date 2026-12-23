@@ -1,0 +1,973 @@
+{
+ "note": "Post-hoc descriptive input audit: share of ideal-filled points in PAINT deflectometry scans.\n\nPAINT's `filled_measurement` replaces missing points with ideal normals (Phipps et al., 2026);\n`raw_measurement` omits them. Both store the same per-point record, so the share is estimated as\n1 - raw_bytes / filled_bytes. Only STAC metadata and HTTP HEAD sizes are read: no measurement is\ndownloaded, no error metric is computed and no verdict is touched. Splits are reported separately.\n",
+ "test": {
+  "id_random": {
+   "n": 37,
+   "median": 0.010491478186300807,
+   "mean": 0.038451096896063096,
+   "p95": 0.1961892478996971,
+   "max": 0.25724657099392734,
+   "n_gt_5pct": 8,
+   "n_gt_10pct": 5
+  },
+  "near_far": {
+   "n": 45,
+   "median": 0.012825692612137174,
+   "mean": 0.03988598306445162,
+   "p95": 0.17083848326884143,
+   "max": 0.25724657099392734,
+   "n_gt_5pct": 12,
+   "n_gt_10pct": 7
+  },
+  "east_west": {
+   "n": 67,
+   "median": 0.010193376315008384,
+   "mean": 0.03426108844532983,
+   "p95": 0.17800208618500235,
+   "max": 0.25724657099392734,
+   "n_gt_5pct": 14,
+   "n_gt_10pct": 8
+  }
+ },
+ "train_in_all_three_splits": {
+  "n": 62,
+  "median": 0.012733403222723816,
+  "mean": 0.030581636406692776,
+  "p95": 0.12948365255697292,
+  "max": 0.26668700578015614,
+  "n_gt_5pct": 10,
+  "n_gt_10pct": 6
+ },
+ "per_mirror": {
+  "AA23": {
+   "scan": "AA23-filled-2021-09-09T19-37-45Z-deflectometry.h5",
+   "raw_measurement": 6648968,
+   "filled_measurement": 7761536,
+   "fill_share": 0.14334379174431455
+  },
+  "AA24": {
+   "scan": "AA24-filled-2021-09-09T19-39-41Z-deflectometry.h5",
+   "raw_measurement": 6791672,
+   "filled_measurement": 7761632,
+   "fill_share": 0.12496856331245798
+  },
+  "AA25": {
+   "scan": "AA25-filled-2021-09-09T19-40-32Z-deflectometry.h5",
+   "raw_measurement": 6754616,
+   "filled_measurement": 7761440,
+   "fill_share": 0.12972128883300005
+  },
+  "AA26": {
+   "scan": "AA26-filled-2021-09-09T19-41-23Z-deflectometry.h5",
+   "raw_measurement": 7295168,
+   "filled_measurement": 7761536,
+   "fill_share": 0.0600870755479328
+  },
+  "AA27": {
+   "scan": "AA27-filled-2021-09-09T19-42-13Z-deflectometry.h5",
+   "raw_measurement": 7384976,
+   "filled_measurement": 7761536,
+   "fill_share": 0.04851616999521746
+  },
+  "AA29": {
+   "scan": "AA29-filled-2021-09-08T19-11-24Z-deflectometry.h5",
+   "raw_measurement": 7652336,
+   "filled_measurement": 7761536,
+   "fill_share": 0.014069380081468408
+  },
+  "AA32": {
+   "scan": "AA32-filled-2021-09-08T19-13-25Z-deflectometry.h5",
+   "raw_measurement": 7760888,
+   "filled_measurement": 7761440,
+   "fill_share": 7.112082294002953e-05
+  },
+  "AA33": {
+   "scan": "AA33-filled-2021-09-08T19-14-05Z-deflectometry.h5",
+   "raw_measurement": 7760816,
+   "filled_measurement": 7761440,
+   "fill_share": 8.039745201926518e-05
+  },
+  "AA34": {
+   "scan": "AA34-filled-2021-09-08T19-14-45Z-deflectometry.h5",
+   "raw_measurement": 7761008,
+   "filled_measurement": 7761440,
+   "fill_share": 5.5659774474858814e-05
+  },
+  "AA39": {
+   "scan": "AA39-filled-2023-09-07T21-29-37Z-deflectometry.h5",
+   "raw_measurement": 7760312,
+   "filled_measurement": 7761440,
+   "fill_share": 0.0001453338555731376
+  },
+  "AA44": {
+   "scan": "AA44-filled-2022-03-03T18-32-49Z-deflectometry.h5",
+   "raw_measurement": 7609472,
+   "filled_measurement": 7761536,
+   "fill_share": 0.019591998284875567
+  },
+  "AB26": {
+   "scan": "AB26-filled-2023-09-07T21-13-17Z-deflectometry.h5",
+   "raw_measurement": 7485560,
+   "filled_measurement": 7761536,
+   "fill_share": 0.0355568794630341
+  },
+  "AB27": {
+   "scan": "AB27-filled-2023-09-07T21-14-01Z-deflectometry.h5",
+   "raw_measurement": 7443800,
+   "filled_measurement": 7761536,
+   "fill_share": 0.04093725777990331
+  },
+  "AB38": {
+   "scan": "AB38-filled-2023-09-07T21-17-05Z-deflectometry.h5",
+   "raw_measurement": 7761056,
+   "filled_measurement": 7761440,
+   "fill_share": 4.947535508870171e-05
+  },
+  "AB39": {
+   "scan": "AB39-filled-2023-09-07T21-18-46Z-deflectometry.h5",
+   "raw_measurement": 7761008,
+   "filled_measurement": 7761440,
+   "fill_share": 5.5659774474858814e-05
+  },
+  "AB42": {
+   "scan": "AB42-filled-2023-09-07T21-20-32Z-deflectometry.h5",
+   "raw_measurement": 7616840,
+   "filled_measurement": 7761536,
+   "fill_share": 0.01864270165080728
+  },
+  "AB44": {
+   "scan": "AB44-filled-2022-03-03T18-40-30Z-deflectometry.h5",
+   "raw_measurement": 7704272,
+   "filled_measurement": 7761536,
+   "fill_share": 0.007377921071293092
+  },
+  "AB45": {
+   "scan": "AB45-filled-2022-03-03T18-41-20Z-deflectometry.h5",
+   "raw_measurement": 7650296,
+   "filled_measurement": 7761536,
+   "fill_share": 0.014332214654418918
+  },
+  "AB47": {
+   "scan": "AB47-filled-2023-09-07T21-23-58Z-deflectometry.h5",
+   "raw_measurement": 6278864,
+   "filled_measurement": 7761536,
+   "fill_share": 0.19102816762042973
+  },
+  "AC24": {
+   "scan": "AC24-filled-2021-09-09T21-05-54Z-deflectometry.h5",
+   "raw_measurement": 7496816,
+   "filled_measurement": 7761632,
+   "fill_share": 0.03411859773820769
+  },
+  "AC25": {
+   "scan": "AC25-filled-2021-09-09T21-07-49Z-deflectometry.h5",
+   "raw_measurement": 7335080,
+   "filled_measurement": 7761536,
+   "fill_share": 0.05494479443244227
+  },
+  "AC26": {
+   "scan": "AC26-filled-2021-09-09T21-08-39Z-deflectometry.h5",
+   "raw_measurement": 7656848,
+   "filled_measurement": 7761536,
+   "fill_share": 0.013488051849530835
+  },
+  "AC27": {
+   "scan": "AC27-filled-2021-09-09T21-09-29Z-deflectometry.h5",
+   "raw_measurement": 7744208,
+   "filled_measurement": 7761536,
+   "fill_share": 0.0022325477843561092
+  },
+  "AC28": {
+   "scan": "AC28-filled-2021-09-09T21-10-20Z-deflectometry.h5",
+   "raw_measurement": 7750112,
+   "filled_measurement": 7761536,
+   "fill_share": 0.0014718736085228556
+  },
+  "AC31": {
+   "scan": "AC31-filled-2021-09-09T21-13-50Z-deflectometry.h5",
+   "raw_measurement": 7761152,
+   "filled_measurement": 7761536,
+   "fill_share": 4.947474314365152e-05
+  },
+  "AC32": {
+   "scan": "AC32-filled-2021-09-09T21-14-42Z-deflectometry.h5",
+   "raw_measurement": 7761056,
+   "filled_measurement": 7761440,
+   "fill_share": 4.947535508870171e-05
+  },
+  "AC33": {
+   "scan": "AC33-filled-2021-09-09T21-15-34Z-deflectometry.h5",
+   "raw_measurement": 7761056,
+   "filled_measurement": 7761440,
+   "fill_share": 4.947535508870171e-05
+  },
+  "AC35": {
+   "scan": "AC35-filled-2023-09-07T20-47-05Z-deflectometry.h5",
+   "raw_measurement": 7697504,
+   "filled_measurement": 7761440,
+   "fill_share": 0.008237646622276329
+  },
+  "AC38": {
+   "scan": "AC38-filled-2023-09-07T21-02-47Z-deflectometry.h5",
+   "raw_measurement": 7761056,
+   "filled_measurement": 7761440,
+   "fill_share": 4.947535508870171e-05
+  },
+  "AC39": {
+   "scan": "AC39-filled-2023-09-07T21-03-35Z-deflectometry.h5",
+   "raw_measurement": 7761008,
+   "filled_measurement": 7761440,
+   "fill_share": 5.5659774474858814e-05
+  },
+  "AC40": {
+   "scan": "AC40-filled-2023-09-07T21-04-20Z-deflectometry.h5",
+   "raw_measurement": 7760816,
+   "filled_measurement": 7761440,
+   "fill_share": 8.039745201926518e-05
+  },
+  "AC42": {
+   "scan": "AC42-filled-2023-09-07T21-05-45Z-deflectometry.h5",
+   "raw_measurement": 7708448,
+   "filled_measurement": 7761440,
+   "fill_share": 0.006827599002247053
+  },
+  "AC43": {
+   "scan": "AC43-filled-2023-09-07T21-06-28Z-deflectometry.h5",
+   "raw_measurement": 7684016,
+   "filled_measurement": 7761536,
+   "fill_share": 0.009987713772119378
+  },
+  "AC47": {
+   "scan": "AC47-filled-2023-09-07T21-07-56Z-deflectometry.h5",
+   "raw_measurement": 7520600,
+   "filled_measurement": 7761536,
+   "fill_share": 0.031042309151178338
+  },
+  "AD36": {
+   "scan": "AD36-filled-2023-09-07T20-31-30Z-deflectometry.h5",
+   "raw_measurement": 7760768,
+   "filled_measurement": 7761536,
+   "fill_share": 9.894948628730305e-05
+  },
+  "AD40": {
+   "scan": "AD40-filled-2023-09-07T20-34-10Z-deflectometry.h5",
+   "raw_measurement": 7760384,
+   "filled_measurement": 7761536,
+   "fill_share": 0.00014842422943084355
+  },
+  "AD42": {
+   "scan": "AD42-filled-2023-09-07T20-35-11Z-deflectometry.h5",
+   "raw_measurement": 7761200,
+   "filled_measurement": 7761632,
+   "fill_share": 5.5658397615343524e-05
+  },
+  "AD44": {
+   "scan": "AD44-filled-2023-09-07T20-37-11Z-deflectometry.h5",
+   "raw_measurement": 7760960,
+   "filled_measurement": 7761536,
+   "fill_share": 7.421211471547728e-05
+  },
+  "AD45": {
+   "scan": "AD45-filled-2023-09-07T20-37-55Z-deflectometry.h5",
+   "raw_measurement": 7671824,
+   "filled_measurement": 7761536,
+   "fill_share": 0.011558536866929425
+  },
+  "AD46": {
+   "scan": "AD46-filled-2023-09-07T20-39-43Z-deflectometry.h5",
+   "raw_measurement": 7635464,
+   "filled_measurement": 7761536,
+   "fill_share": 0.016243176608341403
+  },
+  "AE27": {
+   "scan": "AE27-filled-2023-09-07T20-51-01Z-deflectometry.h5",
+   "raw_measurement": 7760816,
+   "filled_measurement": 7761536,
+   "fill_share": 9.27651433942911e-05
+  },
+  "AE28": {
+   "scan": "AE28-filled-2021-09-09T19-45-20Z-deflectometry.h5",
+   "raw_measurement": 7761104,
+   "filled_measurement": 7761536,
+   "fill_share": 5.565908603655245e-05
+  },
+  "AE29": {
+   "scan": "AE29-filled-2023-09-07T20-48-08Z-deflectometry.h5",
+   "raw_measurement": 7738400,
+   "filled_measurement": 7761536,
+   "fill_share": 0.00298085327440345
+  },
+  "AE30": {
+   "scan": "AE30-filled-2023-09-07T20-55-28Z-deflectometry.h5",
+   "raw_measurement": 7745624,
+   "filled_measurement": 7761440,
+   "fill_share": 0.002037766187717782
+  },
+  "AE34": {
+   "scan": "AE34-filled-2023-09-07T20-58-22Z-deflectometry.h5",
+   "raw_measurement": 7760864,
+   "filled_measurement": 7761536,
+   "fill_share": 8.658080050139016e-05
+  },
+  "AF31": {
+   "scan": "AF31-filled-2023-09-07T20-06-31Z-deflectometry.h5",
+   "raw_measurement": 7760528,
+   "filled_measurement": 7761536,
+   "fill_share": 0.00012987120075202974
+  },
+  "AF32": {
+   "scan": "AF32-filled-2023-09-07T20-08-19Z-deflectometry.h5",
+   "raw_measurement": 7760792,
+   "filled_measurement": 7761536,
+   "fill_share": 9.585731484074156e-05
+  },
+  "AF33": {
+   "scan": "AF33-filled-2023-09-07T20-09-13Z-deflectometry.h5",
+   "raw_measurement": 7746824,
+   "filled_measurement": 7761536,
+   "fill_share": 0.001895501096690122
+  },
+  "AF38": {
+   "scan": "AF38-filled-2023-09-07T20-12-36Z-deflectometry.h5",
+   "raw_measurement": 7760888,
+   "filled_measurement": 7761536,
+   "fill_share": 8.348862905482868e-05
+  },
+  "AF39": {
+   "scan": "AF39-filled-2023-09-07T20-13-20Z-deflectometry.h5",
+   "raw_measurement": 7760960,
+   "filled_measurement": 7761536,
+   "fill_share": 7.421211471547728e-05
+  },
+  "AF40": {
+   "scan": "AF40-filled-2023-09-07T20-14-11Z-deflectometry.h5",
+   "raw_measurement": 7760936,
+   "filled_measurement": 7761536,
+   "fill_share": 7.730428616192775e-05
+  },
+  "AF41": {
+   "scan": "AF41-filled-2023-09-07T20-14-56Z-deflectometry.h5",
+   "raw_measurement": 7760912,
+   "filled_measurement": 7761536,
+   "fill_share": 8.039645760837821e-05
+  },
+  "AF42": {
+   "scan": "AF42-filled-2023-09-07T20-15-40Z-deflectometry.h5",
+   "raw_measurement": 7760888,
+   "filled_measurement": 7761536,
+   "fill_share": 8.348862905482868e-05
+  },
+  "AF44": {
+   "scan": "AF44-filled-2023-09-07T20-19-35Z-deflectometry.h5",
+   "raw_measurement": 7760288,
+   "filled_measurement": 7761536,
+   "fill_share": 0.00016079291521675643
+  },
+  "AF45": {
+   "scan": "AF45-filled-2023-09-07T20-18-49Z-deflectometry.h5",
+   "raw_measurement": 7761032,
+   "filled_measurement": 7761536,
+   "fill_share": 6.493560037601487e-05
+  },
+  "AF46": {
+   "scan": "AF46-filled-2023-09-07T20-16-58Z-deflectometry.h5",
+   "raw_measurement": 7760456,
+   "filled_measurement": 7761632,
+   "fill_share": 0.00015151452684181166
+  },
+  "AG24": {
+   "scan": "AG24-filled-2021-09-09T21-47-01Z-deflectometry.h5",
+   "raw_measurement": 7752824,
+   "filled_measurement": 7761632,
+   "fill_share": 0.0011348128847129546
+  },
+  "AG25": {
+   "scan": "AG25-filled-2021-09-09T21-47-51Z-deflectometry.h5",
+   "raw_measurement": 7758776,
+   "filled_measurement": 7761536,
+   "fill_share": 0.00035559971634480103
+  },
+  "AG27": {
+   "scan": "AG27-filled-2021-09-09T21-50-31Z-deflectometry.h5",
+   "raw_measurement": 7752848,
+   "filled_measurement": 7761536,
+   "fill_share": 0.001119366063624505
+  },
+  "AG28": {
+   "scan": "AG28-filled-2021-09-09T21-51-20Z-deflectometry.h5",
+   "raw_measurement": 7729040,
+   "filled_measurement": 7761536,
+   "fill_share": 0.004186800138529234
+  },
+  "AG29": {
+   "scan": "AG29-filled-2021-09-09T21-52-10Z-deflectometry.h5",
+   "raw_measurement": 7750712,
+   "filled_measurement": 7761440,
+   "fill_share": 0.0013822177327919016
+  },
+  "AG30": {
+   "scan": "AG30-filled-2021-09-09T21-52-59Z-deflectometry.h5",
+   "raw_measurement": 7748432,
+   "filled_measurement": 7761536,
+   "fill_share": 0.0016883256097761645
+  },
+  "AG31": {
+   "scan": "AG31-filled-2021-09-09T21-53-50Z-deflectometry.h5",
+   "raw_measurement": 7749296,
+   "filled_measurement": 7761536,
+   "fill_share": 0.0015770074377030596
+  },
+  "AG32": {
+   "scan": "AG32-filled-2021-09-09T21-54-39Z-deflectometry.h5",
+   "raw_measurement": 7760120,
+   "filled_measurement": 7761440,
+   "fill_share": 0.00017007153311754397
+  },
+  "AG33": {
+   "scan": "AG33-filled-2021-09-09T21-55-29Z-deflectometry.h5",
+   "raw_measurement": 7760984,
+   "filled_measurement": 7761440,
+   "fill_share": 5.8751984167937366e-05
+  },
+  "AG34": {
+   "scan": "AG34-filled-2021-09-09T21-56-18Z-deflectometry.h5",
+   "raw_measurement": 7760744,
+   "filled_measurement": 7761440,
+   "fill_share": 8.967408109838981e-05
+  },
+  "AH39": {
+   "scan": "AH39-filled-2022-03-03T18-13-02Z-deflectometry.h5",
+   "raw_measurement": 7761056,
+   "filled_measurement": 7761440,
+   "fill_share": 4.947535508870171e-05
+  },
+  "AI25": {
+   "scan": "AI25-filled-2021-09-08T20-31-42Z-deflectometry.h5",
+   "raw_measurement": 7760288,
+   "filled_measurement": 7761536,
+   "fill_share": 0.00016079291521675643
+  },
+  "AI26": {
+   "scan": "AI26-filled-2021-09-08T20-32-30Z-deflectometry.h5",
+   "raw_measurement": 7760072,
+   "filled_measurement": 7761536,
+   "fill_share": 0.00018862245823503265
+  },
+  "AI27": {
+   "scan": "AI27-filled-2021-09-08T20-33-18Z-deflectometry.h5",
+   "raw_measurement": 7721360,
+   "filled_measurement": 7761536,
+   "fill_share": 0.0051762950014018205
+  },
+  "AI38": {
+   "scan": "AI38-filled-2022-03-03T18-14-09Z-deflectometry.h5",
+   "raw_measurement": 7761056,
+   "filled_measurement": 7761440,
+   "fill_share": 4.947535508870171e-05
+  },
+  "AJ46": {
+   "scan": "AJ46-filled-2022-03-03T18-15-16Z-deflectometry.h5",
+   "raw_measurement": 7566176,
+   "filled_measurement": 7761632,
+   "fill_share": 0.025182332787743622
+  },
+  "AK23": {
+   "scan": "AK23-filled-2021-09-09T21-34-02Z-deflectometry.h5",
+   "raw_measurement": 7654136,
+   "filled_measurement": 7761536,
+   "fill_share": 0.013837467222982625
+  },
+  "AK24": {
+   "scan": "AK24-filled-2021-09-09T21-33-11Z-deflectometry.h5",
+   "raw_measurement": 7663520,
+   "filled_measurement": 7761536,
+   "fill_share": 0.012628428187410279
+  },
+  "AK25": {
+   "scan": "AK25-filled-2021-09-09T21-32-21Z-deflectometry.h5",
+   "raw_measurement": 6974264,
+   "filled_measurement": 7761632,
+   "fill_share": 0.10144361392037138
+  },
+  "AK26": {
+   "scan": "AK26-filled-2021-09-09T21-31-31Z-deflectometry.h5",
+   "raw_measurement": 7273160,
+   "filled_measurement": 7761728,
+   "fill_share": 0.06294577702284854
+  },
+  "AK27": {
+   "scan": "AK27-filled-2021-09-09T21-30-39Z-deflectometry.h5",
+   "raw_measurement": 7481768,
+   "filled_measurement": 7761536,
+   "fill_share": 0.03604544255157738
+  },
+  "AK28": {
+   "scan": "AK28-filled-2021-09-09T21-29-49Z-deflectometry.h5",
+   "raw_measurement": 7719704,
+   "filled_measurement": 7761536,
+   "fill_share": 0.005389654831208679
+  },
+  "AK29": {
+   "scan": "AK29-filled-2021-09-09T21-28-59Z-deflectometry.h5",
+   "raw_measurement": 7718840,
+   "filled_measurement": 7761536,
+   "fill_share": 0.005500973003281784
+  },
+  "AK30": {
+   "scan": "AK30-filled-2021-09-09T21-27-07Z-deflectometry.h5",
+   "raw_measurement": 5811160,
+   "filled_measurement": 7761536,
+   "fill_share": 0.2512873740455498
+  },
+  "AK31": {
+   "scan": "AK31-filled-2021-09-09T21-26-17Z-deflectometry.h5",
+   "raw_measurement": 7621088,
+   "filled_measurement": 7761536,
+   "fill_share": 0.018095387304780886
+  },
+  "AK32": {
+   "scan": "AK32-filled-2021-09-09T21-25-26Z-deflectometry.h5",
+   "raw_measurement": 7687160,
+   "filled_measurement": 7761536,
+   "fill_share": 0.009582639312630925
+  },
+  "AK33": {
+   "scan": "AK33-filled-2021-09-09T21-42-19Z-deflectometry.h5",
+   "raw_measurement": 7681352,
+   "filled_measurement": 7761536,
+   "fill_share": 0.010330944802678266
+  },
+  "AK34": {
+   "scan": "AK34-filled-2021-09-09T21-41-30Z-deflectometry.h5",
+   "raw_measurement": 7671512,
+   "filled_measurement": 7761632,
+   "fill_share": 0.01161096016920149
+  },
+  "AK39": {
+   "scan": "AK39-filled-2022-03-03T18-17-21Z-deflectometry.h5",
+   "raw_measurement": 7713848,
+   "filled_measurement": 7761536,
+   "fill_share": 0.006144144664148921
+  },
+  "AK54": {
+   "scan": "AK54-filled-2022-03-03T18-19-17Z-deflectometry.h5",
+   "raw_measurement": 7276328,
+   "filled_measurement": 7761728,
+   "fill_share": 0.06253762048863343
+  },
+  "AM24": {
+   "scan": "AM24-filled-2021-09-08T20-45-21Z-deflectometry.h5",
+   "raw_measurement": 5691776,
+   "filled_measurement": 7761728,
+   "fill_share": 0.26668700578015614
+  },
+  "AM26": {
+   "scan": "AM26-filled-2021-09-08T20-47-00Z-deflectometry.h5",
+   "raw_measurement": 7498616,
+   "filled_measurement": 7761728,
+   "fill_share": 0.03389863700454332
+  },
+  "AM27": {
+   "scan": "AM27-filled-2021-09-08T20-47-49Z-deflectometry.h5",
+   "raw_measurement": 7274504,
+   "filled_measurement": 7761728,
+   "fill_share": 0.06277261970530279
+  },
+  "AO23": {
+   "scan": "AO23-filled-2021-09-08T20-51-03Z-deflectometry.h5",
+   "raw_measurement": 7626680,
+   "filled_measurement": 7761536,
+   "fill_share": 0.01737491135775182
+  },
+  "AO27": {
+   "scan": "AO27-filled-2021-09-09T20-13-26Z-deflectometry.h5",
+   "raw_measurement": 7501568,
+   "filled_measurement": 7761728,
+   "fill_share": 0.033518309324933826
+  },
+  "AO28": {
+   "scan": "AO28-filled-2021-09-09T20-14-16Z-deflectometry.h5",
+   "raw_measurement": 7558688,
+   "filled_measurement": 7761728,
+   "fill_share": 0.026159123329237977
+  },
+  "AO29": {
+   "scan": "AO29-filled-2021-09-09T20-15-07Z-deflectometry.h5",
+   "raw_measurement": 7692248,
+   "filled_measurement": 7761728,
+   "fill_share": 0.008951614898125793
+  },
+  "AO30": {
+   "scan": "AO30-filled-2021-09-09T20-15-57Z-deflectometry.h5",
+   "raw_measurement": 7553456,
+   "filled_measurement": 7761536,
+   "fill_share": 0.026809126440951903
+  },
+  "AO35": {
+   "scan": "AO35-filled-2022-03-03T18-25-56Z-deflectometry.h5",
+   "raw_measurement": 7507808,
+   "filled_measurement": 7761536,
+   "fill_share": 0.03269043653215031
+  },
+  "AO49": {
+   "scan": "AO49-filled-2022-03-03T18-36-40Z-deflectometry.h5",
+   "raw_measurement": 6615872,
+   "filled_measurement": 7761536,
+   "fill_share": 0.14760789616900571
+  },
+  "AO50": {
+   "scan": "AO50-filled-2022-03-03T19-01-11Z-deflectometry.h5",
+   "raw_measurement": 7518080,
+   "filled_measurement": 7761728,
+   "fill_share": 0.03139094799508568
+  },
+  "AO51": {
+   "scan": "AO51-filled-2022-03-03T18-37-30Z-deflectometry.h5",
+   "raw_measurement": 7481720,
+   "filled_measurement": 7761632,
+   "fill_share": 0.03606354952154389
+  },
+  "AP49": {
+   "scan": "AP49-filled-2022-03-03T18-56-38Z-deflectometry.h5",
+   "raw_measurement": 6998120,
+   "filled_measurement": 7761536,
+   "fill_share": 0.09835888154097339
+  },
+  "AP50": {
+   "scan": "AP50-filled-2022-03-03T18-57-30Z-deflectometry.h5",
+   "raw_measurement": 6020264,
+   "filled_measurement": 7761536,
+   "fill_share": 0.22434631495621482
+  },
+  "AP51": {
+   "scan": "AP51-filled-2022-03-03T18-58-21Z-deflectometry.h5",
+   "raw_measurement": 6078800,
+   "filled_measurement": 7761824,
+   "fill_share": 0.2168335690167672
+  },
+  "AP60": {
+   "scan": "AP60-filled-2022-03-03T19-00-17Z-deflectometry.h5",
+   "raw_measurement": 6921608,
+   "filled_measurement": 7761824,
+   "fill_share": 0.10824981344591167
+  },
+  "AQ23": {
+   "scan": "AQ23-filled-2021-09-09T20-51-05Z-deflectometry.h5",
+   "raw_measurement": 7512848,
+   "filled_measurement": 7761824,
+   "fill_share": 0.032076996334882146
+  },
+  "AQ24": {
+   "scan": "AQ24-filled-2021-09-09T20-50-15Z-deflectometry.h5",
+   "raw_measurement": 7518080,
+   "filled_measurement": 7761632,
+   "fill_share": 0.03137896772225224
+  },
+  "AQ25": {
+   "scan": "AQ25-filled-2021-09-09T20-49-24Z-deflectometry.h5",
+   "raw_measurement": 7498712,
+   "filled_measurement": 7761728,
+   "fill_share": 0.03388626862471866
+  },
+  "AQ26": {
+   "scan": "AQ26-filled-2021-09-09T20-48-34Z-deflectometry.h5",
+   "raw_measurement": 7556936,
+   "filled_measurement": 7761920,
+   "fill_share": 0.026408929749340393
+  },
+  "AQ27": {
+   "scan": "AQ27-filled-2021-09-09T20-47-43Z-deflectometry.h5",
+   "raw_measurement": 7564856,
+   "filled_measurement": 7761728,
+   "fill_share": 0.0253644549255011
+  },
+  "AQ28": {
+   "scan": "AQ28-filled-2021-09-09T20-46-53Z-deflectometry.h5",
+   "raw_measurement": 7662080,
+   "filled_measurement": 7761728,
+   "fill_share": 0.012838378258037353
+  },
+  "AQ30": {
+   "scan": "AQ30-filled-2021-09-09T20-45-14Z-deflectometry.h5",
+   "raw_measurement": 7599608,
+   "filled_measurement": 7761728,
+   "fill_share": 0.02088710142896011
+  },
+  "AQ31": {
+   "scan": "AQ31-filled-2021-09-09T20-44-25Z-deflectometry.h5",
+   "raw_measurement": 7598360,
+   "filled_measurement": 7761536,
+   "fill_share": 0.021023673664594233
+  },
+  "AQ32": {
+   "scan": "AQ32-filled-2021-09-09T20-42-33Z-deflectometry.h5",
+   "raw_measurement": 7523912,
+   "filled_measurement": 7761728,
+   "fill_share": 0.03063956892073516
+  },
+  "AY26": {
+   "scan": "AY26-filled-2022-03-03T19-03-08Z-deflectometry.h5",
+   "raw_measurement": 7540760,
+   "filled_measurement": 7761632,
+   "fill_share": 0.028456901847446536
+  },
+  "AY27": {
+   "scan": "AY27-filled-2022-03-03T18-29-46Z-deflectometry.h5",
+   "raw_measurement": 7447232,
+   "filled_measurement": 7761824,
+   "fill_share": 0.04053067938670085
+  },
+  "AY28": {
+   "scan": "AY28-filled-2022-03-03T19-03-58Z-deflectometry.h5",
+   "raw_measurement": 7736720,
+   "filled_measurement": 7762112,
+   "fill_share": 0.0032712746221646993
+  },
+  "AY32": {
+   "scan": "AY32-filled-2023-09-07T19-33-01Z-deflectometry.h5",
+   "raw_measurement": 7760840,
+   "filled_measurement": 7761728,
+   "fill_share": 0.00011440751337843391
+  },
+  "AY35": {
+   "scan": "AY35-filled-2023-09-07T19-37-41Z-deflectometry.h5",
+   "raw_measurement": 7683200,
+   "filled_measurement": 7761920,
+   "fill_share": 0.01014182058047497
+  },
+  "AY36": {
+   "scan": "AY36-filled-2023-09-07T19-38-22Z-deflectometry.h5",
+   "raw_measurement": 7731848,
+   "filled_measurement": 7761920,
+   "fill_share": 0.0038742991424801643
+  },
+  "AY37": {
+   "scan": "AY37-filled-2023-09-07T19-52-14Z-deflectometry.h5",
+   "raw_measurement": 7761488,
+   "filled_measurement": 7761920,
+   "fill_share": 5.565633245385726e-05
+  },
+  "AY38": {
+   "scan": "AY38-filled-2023-09-07T19-52-56Z-deflectometry.h5",
+   "raw_measurement": 7716728,
+   "filled_measurement": 7761920,
+   "fill_share": 0.005822270778364169
+  },
+  "AY39": {
+   "scan": "AY39-filled-2023-09-07T19-53-37Z-deflectometry.h5",
+   "raw_measurement": 7760312,
+   "filled_measurement": 7761824,
+   "fill_share": 0.00019479957288393024
+  },
+  "AY55": {
+   "scan": "AY55-filled-2022-03-03T19-04-52Z-deflectometry.h5",
+   "raw_measurement": 7662368,
+   "filled_measurement": 7761920,
+   "fill_share": 0.012825692612137174
+  },
+  "AY56": {
+   "scan": "AY56-filled-2022-03-03T18-21-08Z-deflectometry.h5",
+   "raw_measurement": 6931928,
+   "filled_measurement": 7762112,
+   "fill_share": 0.1069533652696586
+  },
+  "AY57": {
+   "scan": "AY57-filled-2022-03-03T18-33-53Z-deflectometry.h5",
+   "raw_measurement": 7508624,
+   "filled_measurement": 7762304,
+   "fill_share": 0.0326810184192734
+  },
+  "AY60": {
+   "scan": "AY60-filled-2023-02-06T17-46-18Z-deflectometry.h5",
+   "raw_measurement": 7745624,
+   "filled_measurement": 7762304,
+   "fill_share": 0.0021488465280411484
+  },
+  "AY68": {
+   "scan": "AY68-filled-2023-02-06T17-48-11Z-deflectometry.h5",
+   "raw_measurement": 7307744,
+   "filled_measurement": 7762208,
+   "fill_share": 0.05854828935272027
+  },
+  "AY70": {
+   "scan": "AY70-filled-2023-02-06T17-49-02Z-deflectometry.h5",
+   "raw_measurement": 7307360,
+   "filled_measurement": 7762112,
+   "fill_share": 0.05858611676821979
+  },
+  "AY72": {
+   "scan": "AY72-filled-2023-02-06T17-49-53Z-deflectometry.h5",
+   "raw_measurement": 7617512,
+   "filled_measurement": 7762976,
+   "fill_share": 0.01873817463817995
+  },
+  "AZ26": {
+   "scan": "AZ26-filled-2022-03-03T19-05-52Z-deflectometry.h5",
+   "raw_measurement": 6309896,
+   "filled_measurement": 7762112,
+   "fill_share": 0.18709031768673268
+  },
+  "AZ27": {
+   "scan": "AZ27-filled-2022-03-03T19-06-43Z-deflectometry.h5",
+   "raw_measurement": 6333152,
+   "filled_measurement": 7762304,
+   "fill_share": 0.1841144072687697
+  },
+  "AZ28": {
+   "scan": "AZ28-filled-2022-03-03T19-07-33Z-deflectometry.h5",
+   "raw_measurement": 6848072,
+   "filled_measurement": 7761920,
+   "fill_share": 0.11773478726912934
+  },
+  "AZ55": {
+   "scan": "AZ55-filled-2022-03-03T19-08-26Z-deflectometry.h5",
+   "raw_measurement": 7680296,
+   "filled_measurement": 7761728,
+   "fill_share": 0.010491478186300807
+  },
+  "AZ56": {
+   "scan": "AZ56-filled-2022-03-03T19-10-19Z-deflectometry.h5",
+   "raw_measurement": 5765264,
+   "filled_measurement": 7762016,
+   "fill_share": 0.25724657099392734
+  },
+  "BA27": {
+   "scan": "BA27-filled-2023-02-06T18-06-15Z-deflectometry.h5",
+   "raw_measurement": 7716800,
+   "filled_measurement": 7761920,
+   "fill_share": 0.005812994722955156
+  },
+  "BA28": {
+   "scan": "BA28-filled-2023-02-06T18-08-42Z-deflectometry.h5",
+   "raw_measurement": 7758560,
+   "filled_measurement": 7762112,
+   "fill_share": 0.00045760741406464245
+  },
+  "BA29": {
+   "scan": "BA29-filled-2023-02-06T18-09-37Z-deflectometry.h5",
+   "raw_measurement": 7758368,
+   "filled_measurement": 7762208,
+   "fill_share": 0.0004947045995160604
+  },
+  "BA61": {
+   "scan": "BA61-filled-2023-02-06T18-10-55Z-deflectometry.h5",
+   "raw_measurement": 7740848,
+   "filled_measurement": 7762400,
+   "fill_share": 0.002776460888385013
+  },
+  "BA62": {
+   "scan": "BA62-filled-2023-02-06T18-11-49Z-deflectometry.h5",
+   "raw_measurement": 7752176,
+   "filled_measurement": 7762784,
+   "fill_share": 0.00136652005259974
+  },
+  "BA63": {
+   "scan": "BA63-filled-2023-02-06T18-27-25Z-deflectometry.h5",
+   "raw_measurement": 7698584,
+   "filled_measurement": 7762400,
+   "fill_share": 0.008221168710707993
+  },
+  "BA65": {
+   "scan": "BA65-filled-2023-02-06T17-42-39Z-deflectometry.h5",
+   "raw_measurement": 7714736,
+   "filled_measurement": 7762400,
+   "fill_share": 0.006140368958054254
+  },
+  "BA66": {
+   "scan": "BA66-filled-2023-02-06T17-43-30Z-deflectometry.h5",
+   "raw_measurement": 6935960,
+   "filled_measurement": 7761920,
+   "fill_share": 0.10641181563324542
+  },
+  "BA69": {
+   "scan": "BA69-filled-2023-02-06T17-27-05Z-deflectometry.h5",
+   "raw_measurement": 7269632,
+   "filled_measurement": 7762496,
+   "fill_share": 0.06349297957770283
+  },
+  "BA70": {
+   "scan": "BA70-filled-2023-02-06T17-27-05Z-deflectometry.h5",
+   "raw_measurement": 7145240,
+   "filled_measurement": 7762112,
+   "fill_share": 0.07947218488988561
+  },
+  "BA71": {
+   "scan": "BA71-filled-2023-02-06T17-27-05Z-deflectometry.h5",
+   "raw_measurement": 7525472,
+   "filled_measurement": 7761536,
+   "fill_share": 0.030414598347543564
+  },
+  "BA73": {
+   "scan": "BA73-filled-2023-02-06T17-27-05Z-deflectometry.h5",
+   "raw_measurement": 7598528,
+   "filled_measurement": 7762784,
+   "fill_share": 0.021159419095005072
+  },
+  "BB28": {
+   "scan": "BB28-filled-2022-03-03T19-11-13Z-deflectometry.h5",
+   "raw_measurement": 7618208,
+   "filled_measurement": 7762304,
+   "fill_share": 0.01856356050986918
+  },
+  "BB29": {
+   "scan": "BB29-filled-2022-03-03T18-23-04Z-deflectometry.h5",
+   "raw_measurement": 7613912,
+   "filled_measurement": 7761728,
+   "fill_share": 0.019044212835080065
+  },
+  "BB30": {
+   "scan": "BB30-filled-2022-03-03T19-12-03Z-deflectometry.h5",
+   "raw_measurement": 7324880,
+   "filled_measurement": 7761920,
+   "fill_share": 0.05630565633245388
+  },
+  "BB39": {
+   "scan": "BB39-filled-2022-03-03T19-12-55Z-deflectometry.h5",
+   "raw_measurement": 7671728,
+   "filled_measurement": 7762112,
+   "fill_share": 0.011644253522752557
+  },
+  "BC60": {
+   "scan": "BC60-filled-2023-02-06T17-35-38Z-deflectometry.h5",
+   "raw_measurement": 7683560,
+   "filled_measurement": 7762688,
+   "fill_share": 0.010193376315008384
+  },
+  "BC61": {
+   "scan": "BC61-filled-2023-02-06T17-35-38Z-deflectometry.h5",
+   "raw_measurement": 7705592,
+   "filled_measurement": 7762400,
+   "fill_share": 0.007318355147892364
+  },
+  "BC62": {
+   "scan": "BC62-filled-2023-02-06T17-35-38Z-deflectometry.h5",
+   "raw_measurement": 7701584,
+   "filled_measurement": 7762880,
+   "fill_share": 0.007896038583618425
+  },
+  "BC63": {
+   "scan": "BC63-filled-2023-02-06T17-38-21Z-deflectometry.h5",
+   "raw_measurement": 7550768,
+   "filled_measurement": 7762688,
+   "fill_share": 0.02729982191735647
+  },
+  "BC64": {
+   "scan": "BC64-filled-2023-02-06T17-38-21Z-deflectometry.h5",
+   "raw_measurement": 7673552,
+   "filled_measurement": 7762304,
+   "fill_share": 0.011433718648483748
+  },
+  "BC66": {
+   "scan": "BC66-filled-2023-02-06T17-39-52Z-deflectometry.h5",
+   "raw_measurement": 7684112,
+   "filled_measurement": 7762496,
+   "fill_share": 0.010097782981144166
+  },
+  "BC71": {
+   "scan": "BC71-filled-2023-02-06T17-41-18Z-deflectometry.h5",
+   "raw_measurement": 7444568,
+   "filled_measurement": 7762688,
+   "fill_share": 0.040980650001648966
+  }
+ }
+}

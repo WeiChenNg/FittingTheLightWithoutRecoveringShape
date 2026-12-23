@@ -32,6 +32,8 @@ results/
   test/         confirmatory Test outputs and verdict files
   open9_null/   frozen null-model and power tables used by the Test analysis
   open8/        Train-set mechanism study and frozen S-2 models
+  posthoc_receiver_screening.json, audit_defl_fill_share.json
+                descriptive analyses added after unsealing (see below)
   ...           Train/Val outputs from the pre-registered development stages
   archive/2026-12_biased_truth/
                 superseded Val outputs computed before the ground-truth degree
@@ -69,8 +71,17 @@ The Test mirrors are downloaded by `scripts/run_open9_test_prep.py`, which is se
 Figures 1–6 are drawn only from the archived files in `data/` and `results/`; no GPU and no raw data are needed:
 
 ```bash
-python scripts/plot_paper_figures.py     # writes docs/figures_paper/fig*.{pdf,png}
+python scripts/plot_main_figures.py      # writes docs/figures_main/fig*.{pdf,png}
 ```
+
+`scripts/plot_paper_figures.py` draws an earlier version of the same figures and is kept unchanged.
+
+## Analyses added after unsealing
+
+Both are descriptive. Neither reruns an inversion nor changes a verdict.
+
+- `scripts/posthoc_receiver_screening.py` re-analyses values already stored in `results/test/` and writes `results/posthoc_receiver_screening.json` (Fig. 6c,d and Supplementary Table S7). It needs only the files shipped here.
+- `scripts/audit_defl_fill_share.py` estimates the share of filled points in the deflectometry scans and writes `results/audit_defl_fill_share.json` (Supplementary Table S2g). Rerunning it needs network access to PAINT and the raw scans on disk.
 
 ## Running the tests
 
