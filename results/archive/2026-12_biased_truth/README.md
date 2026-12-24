@@ -1,7 +1,7 @@
 # 归档目录：`2026-12_biased_truth`（旧二阶真值缓存下的历史验证集结果）
 
 > **归档日期**：2026-12-11
-> **归档依据**：`docs/AUDIT_PLAN_truth_degree.md` 与 `docs/handoff_E1_gemini/evidence/degree_check/`
+> **归档依据**：三阶 NURBS 真值阶数一致性审计记录（详见论文 Supplementary Note 1 与 `results/gate_b_h6_deg3_check.json`）
 > **权威替代结果**：均位于上级目录 `results/*_deg3*.json` 及 `results/surfaces/*_deg3*_cp.pt`；**论文声称一律以审计后的三阶 `[3,3]` 判定为准**。
 
 ---

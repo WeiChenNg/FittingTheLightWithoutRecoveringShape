@@ -112,12 +112,13 @@ def add_title_and_badge(
     fg: str = "#115E59",
     fontsize: float = 8.6,
     pad: float = 7.0,
+    badge_y: float = 1.095,
 ):
     """Left-aligned title with non-overlapping right-aligned evidence badge above title."""
     ax.set_title(title, loc="left", fontsize=fontsize, fontweight="bold", pad=pad)
     if badge:
         ax.text(
-            1.0, 1.095, badge, transform=ax.transAxes,
+            1.0, badge_y, badge, transform=ax.transAxes,
             fontsize=6.4, fontweight="bold", va="bottom", ha="right", color=fg,
             bbox=dict(boxstyle="round,pad=0.20", facecolor=bg, edgecolor="none", alpha=0.95),
         )
@@ -320,13 +321,14 @@ def make_fig1():
                      label="Ideal flat mirror" if idx == 0 else None)
         ax_d.scatter([idx + 0.16], [pm_vals.mean()], s=48, c=COL["pm"], edgecolors="white", lw=0.8, zorder=5,
                      label="Mean mirror (no image)" if idx == 0 else None)
-        ax_d.text(idx - 0.20, id_vals.mean() + 0.19, f"{id_vals.mean():.2f}", ha="center", fontsize=6.7, color="#374151", fontweight="bold",
-                  bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85))
-        ax_d.text(idx + 0.22, pm_vals.mean() - 0.24, f"{pm_vals.mean():.2f}", ha="center", fontsize=6.7, color=COL["pm"], fontweight="bold",
-                  bbox=dict(boxstyle="round,pad=0.12", fc="white", ec="none", alpha=0.85))
+        ax_d.text(idx - 0.24, id_vals.mean(), f"{id_vals.mean():.2f}", ha="right", va="center", fontsize=6.6, color="#374151", fontweight="bold",
+                  zorder=7, bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="none", alpha=0.92))
+        ax_d.text(idx + 0.24, pm_vals.mean(), f"{pm_vals.mean():.2f}", ha="left", va="center", fontsize=6.6, color=COL["pm"], fontweight="bold",
+                  zorder=7, bbox=dict(boxstyle="round,pad=0.10", fc="white", ec="none", alpha=0.92))
 
     ax_d.set_xticks(pos)
     ax_d.set_xticklabels([SPLIT_LABELS[s] for s in SPLITS], fontsize=7.4)
+    ax_d.set_xlim(-0.62, 2.66)
     ax_d.set_ylabel("3D normal RMSE (mrad) ↓")
     ax_d.set_ylim(0.22, 2.95)
     add_title_and_badge(ax_d, "Zero-image mean mirror", "Test", bg="#CCFBF1", fg="#115E59")
@@ -634,11 +636,15 @@ def make_fig3():
         xpos = x + (ti - 1) * w
         ax_b.bar(xpos, vals, width=w * 0.86, color=tcol, alpha=0.90, label=tname, zorder=3)
         for xi, v, vd in zip(xpos, vals, verts):
-            yoff = v + 0.004 if v >= 0 else v - 0.005
             vcol = "#15803D" if vd == "A" else ("#B91C1C" if vd == "B" else "#334155")
-            ax_b.text(xi, yoff, f"{v:+.3f}\n({vd})".replace("-", "−"), ha="center", va="bottom" if v >= 0 else "top",
-                      fontsize=6.4, fontweight="bold", color=vcol, zorder=6,
-                      bbox=dict(boxstyle="round,pad=0.05", fc="white", ec="none", alpha=0.9))
+            if 0.029 < v < 0.045:
+                ax_b.text(xi, v - 0.004, f"{v:+.3f}\n({vd})".replace("-", "−"), ha="center", va="top",
+                          fontsize=6.2, fontweight="bold", color="white", zorder=6)
+            else:
+                yoff = v + 0.004 if v >= 0 else v - 0.005
+                ax_b.text(xi, yoff, f"{v:+.3f}\n({vd})".replace("-", "−"), ha="center", va="bottom" if v >= 0 else "top",
+                          fontsize=6.4, fontweight="bold", color=vcol, zorder=6,
+                          bbox=dict(boxstyle="round,pad=0.05", fc="white", ec="none", alpha=0.9))
 
     ax_b.set_xticks(x)
     ax_b.set_xticklabels([SPLIT_LABELS[s] for s in SPLITS], fontsize=7.8)
@@ -1016,7 +1022,7 @@ def make_fig6():
         ax.set_xticklabels(["10%", "20%\n(primary)", "30%"], fontsize=7.5)
         ax.set_ylim(0.0, 1.07)
         if idx == 2:
-            add_title_and_badge(ax, SPLIT_SHORT[sp], "Test, simulated receiver: all B", bg="#CCFBF1", fg="#115E59", fontsize=8.6, pad=6)
+            add_title_and_badge(ax, SPLIT_SHORT[sp], "Test, simulated receiver: all B", bg="#CCFBF1", fg="#115E59", fontsize=8.6, pad=6, badge_y=1.145)
         else:
             ax.set_title(SPLIT_SHORT[sp], loc="left", fontsize=8.6, fontweight="bold", pad=6)
         ax.set_xlabel("Inspection budget (% of mirrors)")
