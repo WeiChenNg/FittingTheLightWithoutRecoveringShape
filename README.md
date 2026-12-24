@@ -3,7 +3,7 @@
 Code and archived outputs for the paper
 
 > **Fitting the light without recovering the shape: a pre-registered field benchmark of physics-based inverse rendering**
-> Wei Chen Ng, Qiyi Xie, Yan Kang Lee, Nur Afifah Binti Kamaruzaman, Hakim Qaid Abdullah Abdulrab, Wei Hown Tee, Jian Ding Tan. *Manuscript under review.*
+> Wei Chen Ng, Qiyi Xie, Yan Kang Lee, Wei Hown Tee, Jian Ding Tan. *Manuscript under review.*
 
 The study evaluates physics-based differentiable inverse rendering of heliostat mirror surfaces on field data from the PAINT database. Reconstructions are made with the ARTIST ray tracer and scored against deflectometry. Every confirmatory analysis was fixed before the held-out Test set was unsealed. The results, and the limits on what they support, are given in the paper; this repository does not restate them.
 
